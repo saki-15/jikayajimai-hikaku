@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>無料相談｜60代からの実家じまい</title>
+<meta name="description" content="実家のことで困ったら、まずここで相談してください。専門家ではありませんが、悩みを整理して、どこに相談すべきかを一緒に考えます。相談は無料です。">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: #faf7f2;
+    color: #33302b;
+    font-size: 19px;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+  header { text-align: center; padding: 28px 0 8px; }
+  .site-name { font-size: 17px; color: #8a7a63; letter-spacing: .08em; }
+  h1 { font-size: 34px; line-height: 1.45; margin: 10px 0 14px; color: #4a3f30; }
+  .lead { font-size: 20px; }
+  .card {
+    background: #fff;
+    border: 1px solid #e7ddcd;
+    border-radius: 16px;
+    padding: 26px 24px;
+    margin: 24px 0;
+    box-shadow: 0 2px 10px rgba(90, 70, 40, .06);
+  }
+  .card h2 { font-size: 24px; margin: 0 0 12px; color: #4a3f30; }
+  .card ul { margin: 8px 0; padding-left: 1.3em; }
+  .card li { margin: 6px 0; }
+  .note { background: #f3ecdf; border-radius: 12px; padding: 16px 18px; font-size: 18px; }
+  label { display: block; font-weight: bold; margin: 26px 0 8px; font-size: 20px; color: #4a3f30; }
+  .hint { font-size: 16px; color: #7a6f5f; font-weight: normal; }
+  input[type="text"], input[type="email"], select, textarea {
+    width: 100%;
+    font-size: 20px;
+    padding: 14px;
+    border: 2px solid #cfc2ab;
+    border-radius: 10px;
+    background: #fffdf9;
+    color: #33302b;
+  }
+  textarea { min-height: 150px; }
+  .radio-group label {
+    display: block;
+    font-weight: normal;
+    font-size: 20px;
+    margin: 8px 0;
+    padding: 12px 14px;
+    border: 2px solid #e0d4bd;
+    border-radius: 10px;
+    background: #fffdf9;
+    cursor: pointer;
+  }
+  .radio-group input { transform: scale(1.4); margin-right: 10px; }
+  button[type="submit"] {
+    display: block;
+    width: 100%;
+    margin-top: 36px;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    background: #b56a32;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+  }
+  button[type="submit"]:hover { background: #a05c29; }
+  .disclaimer { font-size: 16px; color: #7a6f5f; margin-top: 28px; }
+  .back { display: inline-block; margin-top: 20px; color: #8a5a2b; font-size: 18px; }
+  footer { text-align: center; color: #9a8c74; font-size: 15px; padding: 24px 0 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="site-name">60代からの実家じまい</div>
+    <h1>実家のこと、<br>まず相談してください</h1>
+    <p class="lead">売るか、貸すか、残すか。何から手をつければいいか分からないときは、ここで聞いてください。相談は無料です。</p>
+  </header>
+
+  <div class="card">
+    <h2>この相談窓口について</h2>
+    <p>私は専門家ではありません。実家じまいを調べて発信している者です。</p>
+    <p>できることは、<strong>悩みを整理して、どこに相談すべきかを一緒に考えること</strong>です。査定や見積もり、専門家の相談など、その人に合った相談先を案内します。</p>
+    <div class="note">
+      法律・税金・不動産取引の判断そのものは、弁護士・税理士・不動産会社などの専門家に確認してください。その場合も、どこへ行けばいいかは案内します。
+    </div>
+    <ul>
+      <li>返信はメールで、目安は24時間以内です</li>
+      <li>無理に申し込みをすすめることはありません</li>
+      <li>住所の詳しい番地や口座情報などは聞きません</li>
+    </ul>
+  </div>
+
+  <form name="soudan" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="soudan-thanks.html">
+    <input type="hidden" name="form-name" value="soudan">
+    <p style="display:none"><label>この欄は空のままにしてください <input name="bot-field"></label></p>
+
+    <label for="name">お名前 <span class="hint">（ニックネームでも大丈夫です）</span></label>
+    <input type="text" id="name" name="お名前" required>
+
+    <label for="email">メールアドレス <span class="hint">（返信先です）</span></label>
+    <input type="email" id="email" name="メールアドレス" required>
+
+    <label for="place">実家の所在地 <span class="hint">（都道府県と市区町村までで大丈夫です）</span></label>
+    <input type="text" id="place" name="実家の所在地" placeholder="例：岐阜県岐阜市" required>
+
+    <label>実家の所有者はどなたですか</label>
+    <div class="radio-group">
+      <label><input type="radio" name="所有者" value="自分" required>自分</label>
+      <label><input type="radio" name="所有者" value="親">親</label>
+      <label><input type="radio" name="所有者" value="相続済み（自分や家族）">相続済み（自分や家族）</label>
+      <label><input type="radio" name="所有者" value="その他・分からない">その他・分からない</label>
+    </div>
+
+    <label>今の状況はどれに近いですか</label>
+    <div class="radio-group">
+      <label><input type="radio" name="現在の状況" value="空き家になっている" required>空き家になっている</label>
+      <label><input type="radio" name="現在の状況" value="親が住んでいる">親が住んでいる</label>
+      <label><input type="radio" name="現在の状況" value="相続したばかり">相続したばかり</label>
+      <label><input type="radio" name="現在の状況" value="その他">その他</label>
+    </div>
+
+    <label>希望はどれに近いですか</label>
+    <div class="radio-group">
+      <label><input type="radio" name="希望" value="売りたい" required>売りたい</label>
+      <label><input type="radio" name="希望" value="貸したい">貸したい</label>
+      <label><input type="radio" name="希望" value="残したい・直して住みたい">残したい・直して住みたい</label>
+      <label><input type="radio" name="希望" value="まだ決めていない">まだ決めていない</label>
+    </div>
+
+    <label>時期の目安はどれくらいですか</label>
+    <div class="radio-group">
+      <label><input type="radio" name="時期感" value="すぐ動きたい" required>すぐ動きたい</label>
+      <label><input type="radio" name="時期感" value="半年以内">半年以内</label>
+      <label><input type="radio" name="時期感" value="まだ未定">まだ未定</label>
+    </div>
+
+    <label for="worry">一番困っていること <span class="hint">（自由に書いてください）</span></label>
+    <textarea id="worry" name="困りごと" placeholder="例：荷物が多くて片付けが進みません。売るにしても何から始めればいいか分かりません。" required></textarea>
+
+    <button type="submit">相談を送る（無料）</button>
+  </form>
+
+  <p class="disclaimer">※本相談は一般的な情報提供と相談先の案内であり、法律・税務・不動産取引の助言ではありません。最終的な判断は専門家に確認してください。いただいた内容は相談への返信にのみ使い、第三者に渡すことはありません。</p>
+
+  <a class="back" href="index.html">← 比較サイトに戻る</a>
+
+  <footer>60代からの実家じまい</footer>
+</div>
+</body>
+</html>

@@ -156,5 +156,28 @@
 
   <footer>60代からの実家じまい</footer>
 </div>
+
+<script>
+document.querySelector('form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var form = e.target;
+  var btn = form.querySelector('button[type="submit"]');
+  btn.disabled = true;
+  btn.textContent = '送信中です…';
+  var data = {};
+  new FormData(form).forEach(function(v, k) { data[k] = v; });
+  fetch('https://formsubmit.co/ajax/xiaofeitianzhong33@gmail.com', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(data)
+  }).then(function() {
+    window.location.href = 'soudan-thanks.html';
+  }).catch(function() {
+    btn.disabled = false;
+    btn.textContent = '相談を送る（無料）';
+    alert('送信できませんでした。少し時間をおいて、もう一度お試しください。');
+  });
+});
+</script>
 </body>
 </html>
